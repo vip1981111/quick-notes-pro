@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Quick Notes Pro | سياسة الخصوصية</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+            background: #f5f5f5;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .lang-btn {
+            padding: 10px 25px;
+            border: 2px solid #1565C0;
+            border-radius: 25px;
+            background: white;
+            color: #1565C0;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s;
+        }
+        .lang-btn.active, .lang-btn:hover {
+            background: #1565C0;
+            color: white;
+        }
+        .content {
+            padding: 40px 30px;
+            line-height: 1.8;
+        }
+        .section {
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+        h2 {
+            color: #1565C0;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e3f2fd;
+        }
+        h2:first-child {
+            margin-top: 0;
+        }
+        p, li {
+            color: #444;
+            margin-bottom: 15px;
+        }
+        ul {
+            padding-right: 25px;
+            padding-left: 25px;
+        }
+        .highlight {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 4px solid #1565C0;
+            margin: 20px 0;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        .contact-box a {
+            color: #2e7d32;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .app-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+            .content {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="app-icon">📝</div>
+            <h1>Quick Notes Pro</h1>
+            <p>Privacy Policy | سياسة الخصوصية</p>
+        </div>
+
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="showLang('ar')">العربية</button>
+            <button class="lang-btn" onclick="showLang('en')">English</button>
+        </div>
+
+        <div class="content">
+            <!-- Arabic Section -->
+            <div id="ar" class="section active">
+                <h2>مقدمة</h2>
+                <p>مرحباً بك في تطبيق <strong>Quick Notes Pro</strong>. نحن نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح سياسة الخصوصية هذه كيفية جمع واستخدام وحماية معلوماتك عند استخدام تطبيقنا.</p>
+
+                <div class="highlight">
+                    <strong>ملخص:</strong> تطبيق Quick Notes Pro هو تطبيق ذكي لتدوين الملاحظات مع تسجيل صوتي. نحن لا نجمع بيانات شخصية حساسة، وجميع ملاحظاتك وتسجيلاتك تُخزن محلياً على جهازك فقط.
+                </div>
+
+                <h2>المعلومات التي نجمعها</h2>
+                <p><strong>البيانات المخزنة محلياً:</strong></p>
+                <ul>
+                    <li>الملاحظات النصية</li>
+                    <li>التسجيلات الصوتية</li>
+                    <li>إعدادات التطبيق والتفضيلات</li>
+                </ul>
+                <p>هذه البيانات تُخزن على جهازك فقط ولا تُرسل إلى خوادمنا.</p>
+
+                <h2>أذونات التطبيق</h2>
+                <p>يطلب التطبيق الأذونات التالية:</p>
+                <ul>
+                    <li><strong>الميكروفون:</strong> لتسجيل الملاحظات الصوتية</li>
+                    <li><strong>التعرف على الكلام:</strong> لتحويل الصوت إلى نص</li>
+                </ul>
+                <p>لن يتم استخدام هذه الأذونات إلا عند طلبك صراحة، ويمكنك رفضها في أي وقت.</p>
+
+                <h2>الإعلانات (Google AdMob)</h2>
+                <p>يستخدم تطبيقنا خدمة Google AdMob لعرض الإعلانات. قد تجمع Google معلومات معينة لأغراض الإعلان، بما في ذلك:</p>
+                <ul>
+                    <li>معرّف الإعلان (Advertising ID)</li>
+                    <li>معلومات الجهاز العامة</li>
+                    <li>بيانات التفاعل مع الإعلانات</li>
+                </ul>
+                <p>يمكنك إلغاء الاشتراك في الإعلانات المخصصة من خلال إعدادات جهازك، أو الاشتراك في النسخة المدفوعة لإزالة الإعلانات نهائياً.</p>
+
+                <h2>تتبع الشفافية (App Tracking Transparency)</h2>
+                <p>على أجهزة iOS، سيطلب التطبيق إذنك قبل تتبع نشاطك عبر التطبيقات والمواقع الأخرى. يمكنك رفض هذا الإذن وسيستمر التطبيق في العمل بشكل طبيعي.</p>
+
+                <h2>الاشتراكات داخل التطبيق</h2>
+                <p>نقدم خيارات اشتراك لإزالة الإعلانات:</p>
+                <ul>
+                    <li>اشتراك شهري: $1.99/شهر</li>
+                    <li>اشتراك سنوي: $14.99/سنة</li>
+                </ul>
+                <p>تتم معالجة جميع عمليات الشراء من خلال App Store/Google Play، ولا نحتفظ بأي معلومات دفع.</p>
+
+                <h2>أمان البيانات</h2>
+                <p>نحن نأخذ أمان بياناتك على محمل الجد:</p>
+                <ul>
+                    <li>جميع ملاحظاتك وتسجيلاتك تُخزن محلياً على جهازك</li>
+                    <li>لا نبيع أو نشارك بياناتك مع أطراف ثالثة</li>
+                    <li>لا نطلب تسجيل دخول أو حساب</li>
+                </ul>
+
+                <h2>حقوقك</h2>
+                <p>لديك الحق في:</p>
+                <ul>
+                    <li>حذف جميع بياناتك عن طريق حذف التطبيق</li>
+                    <li>رفض تتبع الإعلانات</li>
+                    <li>الاشتراك لإزالة الإعلانات</li>
+                </ul>
+
+                <h2>خصوصية الأطفال</h2>
+                <p>تطبيقنا غير موجه للأطفال دون سن 13 عاماً. نحن لا نجمع عن قصد معلومات شخصية من الأطفال.</p>
+
+                <h2>التغييرات على هذه السياسة</h2>
+                <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ "آخر تحديث".</p>
+
+                <p><strong>آخر تحديث:</strong> يناير 2025</p>
+
+                <div class="contact-box">
+                    <h3>تواصل معنا</h3>
+                    <p>إذا كان لديك أي أسئلة حول سياسة الخصوصية، يرجى التواصل معنا:</p>
+                    <p>📧 <a href="mailto:vip1981.1@gmail.com">vip1981.1@gmail.com</a></p>
+                </div>
+            </div>
+
+            <!-- English Section -->
+            <div id="en" class="section">
+                <h2>Introduction</h2>
+                <p>Welcome to <strong>Quick Notes Pro</strong>. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and protect your information when using our app.</p>
+
+                <div class="highlight">
+                    <strong>Summary:</strong> Quick Notes Pro is a smart note-taking app with voice recording. We do not collect sensitive personal data, and all your notes and recordings are stored locally on your device only.
+                </div>
+
+                <h2>Information We Collect</h2>
+                <p><strong>Data Stored Locally:</strong></p>
+                <ul>
+                    <li>Text notes</li>
+                    <li>Voice recordings</li>
+                    <li>App settings and preferences</li>
+                </ul>
+                <p>This data is stored on your device only and is not sent to our servers.</p>
+
+                <h2>App Permissions</h2>
+                <p>The app requests the following permissions:</p>
+                <ul>
+                    <li><strong>Microphone:</strong> To record voice notes</li>
+                    <li><strong>Speech Recognition:</strong> To convert voice to text</li>
+                </ul>
+                <p>These permissions are only used when you explicitly request them, and you can decline them at any time.</p>
+
+                <h2>Advertising (Google AdMob)</h2>
+                <p>Our app uses Google AdMob to display advertisements. Google may collect certain information for advertising purposes, including:</p>
+                <ul>
+                    <li>Advertising ID</li>
+                    <li>General device information</li>
+                    <li>Ad interaction data</li>
+                </ul>
+                <p>You can opt out of personalized ads through your device settings, or subscribe to remove ads entirely.</p>
+
+                <h2>App Tracking Transparency</h2>
+                <p>On iOS devices, the app will request your permission before tracking your activity across other apps and websites. You can decline this permission and the app will continue to function normally.</p>
+
+                <h2>In-App Subscriptions</h2>
+                <p>We offer subscription options to remove ads:</p>
+                <ul>
+                    <li>Monthly subscription: $1.99/month</li>
+                    <li>Yearly subscription: $14.99/year</li>
+                </ul>
+                <p>All purchases are processed through the App Store/Google Play, and we do not retain any payment information.</p>
+
+                <h2>Data Security</h2>
+                <p>We take your data security seriously:</p>
+                <ul>
+                    <li>All your notes and recordings are stored locally on your device</li>
+                    <li>We do not sell or share your data with third parties</li>
+                    <li>We do not require login or account creation</li>
+                </ul>
+
+                <h2>Your Rights</h2>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Delete all your data by uninstalling the app</li>
+                    <li>Decline ad tracking</li>
+                    <li>Subscribe to remove ads</li>
+                </ul>
+
+                <h2>Children's Privacy</h2>
+                <p>Our app is not directed at children under 13 years of age. We do not knowingly collect personal information from children.</p>
+
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date.</p>
+
+                <p><strong>Last Updated:</strong> January 2025</p>
+
+                <div class="contact-box">
+                    <h3>Contact Us</h3>
+                    <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                    <p>📧 <a href="mailto:vip1981.1@gmail.com">vip1981.1@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 Quick Notes Pro. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(lang).classList.add('active');
+            event.target.classList.add('active');
+
+            if (lang === 'en') {
+                document.documentElement.setAttribute('dir', 'ltr');
+                document.documentElement.setAttribute('lang', 'en');
+            } else {
+                document.documentElement.setAttribute('dir', 'rtl');
+                document.documentElement.setAttribute('lang', 'ar');
+            }
+        }
+    </script>
+</body>
+</html>
